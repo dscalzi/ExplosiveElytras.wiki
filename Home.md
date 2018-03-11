@@ -97,8 +97,7 @@ explosiveelytras.*
 
 # Configuration File
 
-```
-#!YAML
+```YAML
 
 #-----------------------------------------------
 #          Explosive Elytras Config
