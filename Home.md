@@ -44,21 +44,21 @@ A Developer API is provided and actively maintained. More details on this are pr
 
 # Disclaimer for Usage with Protection Plugins
 
-Unfortunately many of the Protection/Logging plugins do not guard against the [BlockExplodeEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockExplodeEvent.html). This is the event which is triggered by explosions in this plugin, therefore sometimes explosions are not prevented and destroyed blocks may not be logged.
+Some protection/logging plugins may not guard against the [BlockExplodeEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockExplodeEvent.html). This is the event which is triggered by explosions in this plugin. If the protection plugin you are using is out of date (no updates in several years), destroyed blocks may not be logged.
 
 Below is a list of common protection plugins and their status on this.
 
-* **✓ WorldGuard**: I have integrated support with this plugin. Details:
+* **✓ WorldGuard**: Integrated support added. Details:
     * Explosions **will not** occur if `block-tnt` is set to true.
     * Explosions **will not** occur in regions where the `tnt` flag is set to deny. 
     * If `block-tnt-block-damage` is set to true explosions will still occur but **will not** damage blocks. 
     * You **will not** blow up in regions where you're not a member unless you have the bypass permission.
     * **In the latest WorldGuard versions, the configuration option `explosion-flags-block-entity-damage` is enabled by default. This will cause ExplosiveElytras to work improperly. Please disable it.**
 * **✓ GriefPrevention**: Supports this event.
-* **✘ CoreProtect**: Does not support this event. An [issue](https://dev.bukkit.org/projects/coreprotect/issues/821) has been submitted with them.
-* **✓ LogBlock**: Supported as of commit [defcfee](https://github.com/LogBlock/LogBlock/commit/6dc3c5765a6a4ac9bc9bcd4734015f735dbe67e2).
+* **✘ CoreProtect**: Does not support this event. An [issue](https://dev.bukkit.org/projects/coreprotect/issues/821) has been submitted with them. Plugin looks abandoned, no updates in 2 years and bugs arent being fixed.
+* **✓ LogBlock**: Supported as of commit [defcfee](https://github.com/LogBlock/LogBlock/commit/6dc3c5765a6a4ac9bc9bcd4734015f735dbe67e2). This is available on the [LogBlock build server](https://ci.md-5.net/job/LogBlock/).
 
-**These are the 4 major plugins that we have tested. If you use another protection plugin it is recommended that you check with the author before using ExplosiveElytras. The developers of ExplosiveElytras are not responsible for any irreversible block damage.**
+**These are the 4 major plugins that we have tested. If you use another protection plugin please check with us.**
 
 ---
 
