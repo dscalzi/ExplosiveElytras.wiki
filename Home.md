@@ -55,7 +55,7 @@ Below is a list of common protection plugins and their status on this.
     * You **will not** blow up in regions where you're not a member unless you have the bypass permission.
     * **In the latest WorldGuard versions, the configuration option `explosion-flags-block-entity-damage` is enabled by default. This will cause ExplosiveElytras to work improperly. Please disable it.**
 * **✓ GriefPrevention**: Supports this event.
-* **✓ CoreProtect:** Supported in CoreProtect v2.15.0+. (issue)
+* **✓ CoreProtect:** Supported in CoreProtect v2.15.0+. ([issue](https://dev.bukkit.org/projects/coreprotect/issues/821))
 * **✓ LogBlock**: Supported as of commit [defcfee](https://github.com/LogBlock/LogBlock/commit/6dc3c5765a6a4ac9bc9bcd4734015f735dbe67e2). This is available on the [LogBlock build server](https://ci.md-5.net/job/LogBlock/).
 
 **These are the 4 major plugins that we have tested. If you use another protection plugin please check with us.**
