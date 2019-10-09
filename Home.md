@@ -48,7 +48,8 @@ Some protection/logging plugins may not guard against the [BlockExplodeEvent](ht
 
 Below is a list of common protection plugins and their status on this.
 
-* **✓ WorldGuard**: Integrated support added. Details:
+* **✓ WorldGuard 7**: Integrated support added. Details:
+    * **NOTE** WorldGuard integration is only available for WorldGuard 7 (1.13+). If you need WorldGuard integration for an older server version running WorldGuard 6, you will have to use v0.10.2 of ExplosiveElytras.
     * Explosions **will not** occur if `block-tnt` is set to true.
     * Explosions **will not** occur in regions where the `tnt` flag is set to deny. 
     * If `block-tnt-block-damage` is set to true explosions will still occur but **will not** damage blocks. 
