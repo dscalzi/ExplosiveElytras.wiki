@@ -228,7 +228,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.dscalzi:ExplosiveElytras:VERSION'
+    implementation 'com.dscalzi:ExplosiveElytras:VERSION'
 }
 ```
 
